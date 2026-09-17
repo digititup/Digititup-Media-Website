@@ -21,180 +21,204 @@ const REELS_DATA = [
     client: 'Yatri Motorcycles',
     title: 'I Visited Yatri P2 🤯 Made-In-Nepal EV Revolution',
     category: 'commercial',
-    views: '640K+',
-    likes: '48.2K',
     tag: 'Made in Nepal',
     poster: 'assets/images/reel_yt_VJcx64BvP2M.jpg',
     youtubeId: 'VJcx64BvP2M',
     desc: 'High-voltage on-ground tour of Nepal\'s breakthrough electric mobility startup. Precision cinema sound design, dynamic cuts, and founder engineering vision.',
-    youtube: { views: '641K', likes: '48.2K', retention: '89%' },
-    facebook: { reach: '920K', shares: '14.8K', reactions: '58K' },
-    metrics: { views: '641K Views', shares: '14.8K Shares' }
+    distribution: '4 Platforms',
+    retention: '89%',
+    format: '4K Cinema',
+    hookSpeed: '< 2.8s',
+    audioMaster: 'Spatial Bass',
+    motionVfx: 'Kinetic 4K',
+    blueprintDesc: 'Fast-paced founder narrative engineered for multi-platform viral syndication.'
   },
   {
     id: 'yt-focus-secret',
     client: 'Pratik Chaudhary / VIP Personal Brand',
     title: '18-Hour Energy Secret: The Science of High Output',
     category: 'explainers',
-    views: '950K+',
-    likes: '72.1K',
     tag: 'High-Retention',
     poster: 'assets/images/reel_yt_-ysj9kfpgzo.jpg',
     youtubeId: '-ysj9kfpgzo',
     desc: 'Deeply researched productivity breakdown with kinetic typography, retention-optimized pacing, and visual diagram overlays for founder audience.',
-    youtube: { views: '950K', likes: '72.1K', retention: '88%' },
-    facebook: { reach: '1.2M', shares: '18.5K', reactions: '76K' },
-    metrics: { retention: '88% Retention', views: '950K Views' }
+    distribution: 'Omnichannel',
+    retention: '88%',
+    format: '9:16 Cinema',
+    hookSpeed: '< 2.5s',
+    audioMaster: 'Studio Vocals',
+    motionVfx: 'Diagram Motion',
+    blueprintDesc: 'Retention-engineered pacing designed to convert viewers into client inquiries.'
   },
   {
     id: 'yt-nims-purja',
     client: 'Pratik Chaudhary · Decodes',
     title: 'We Will Not Forget What Nirmal Purja Achieved 🇳🇵',
     category: 'campaigns',
-    views: '5.2M+',
-    likes: '310K',
     tag: 'National Pride',
     poster: 'assets/images/reel_yt_kv2hh62Tfak.jpg',
     youtubeId: 'kv2hh62Tfak',
     desc: 'An epic, high-retention tribute to 14 Peaks record-breaker Nimsdai. Cinema pacing, orchestral sound design, and emotional mass resonance.',
-    youtube: { views: '5.2M', likes: '310K', retention: '94%' },
-    facebook: { reach: '6.8M', shares: '46.0K', reactions: '280K' },
-    metrics: { views: '5.2M Views', shares: '46K Shares' }
+    distribution: 'Omnichannel',
+    retention: '94%',
+    format: 'Cinema Grade',
+    hookSpeed: '< 2.4s',
+    audioMaster: 'Orchestral Mix',
+    motionVfx: 'Macro Rigs',
+    blueprintDesc: 'Emotional crescendo pacing driving organic shares across all 4 feeds.'
   },
   {
     id: 'yt-luxury-hotel',
     client: 'Shinta Mani Mustang / Luxury Tourism',
     title: 'Nepal\'s Most Luxury Hotel On Earth 🇳🇵',
     category: 'campaigns',
-    views: '4.2M+',
-    likes: '185K',
     tag: 'Ultra-Luxury',
     poster: 'assets/images/reel_yt_NK8dD5vUsPw.jpg',
     youtubeId: 'NK8dD5vUsPw',
     desc: 'A bespoke ultra-luxury visual tour of Shinta Mani Mustang. Breathtaking Himalayan cinematography and high-status brand positioning.',
-    youtube: { views: '4.2M', likes: '185K', retention: '86%' },
-    facebook: { reach: '5.5M', shares: '38.0K', reactions: '190K' },
-    metrics: { views: '4.2M Views', inquiries: '+140% Bookings' }
+    distribution: 'Omnichannel',
+    retention: '86%',
+    format: '4K Cinema',
+    hookSpeed: '< 3.0s',
+    audioMaster: 'Ambient Audio',
+    motionVfx: 'FPV Cinematics',
+    blueprintDesc: 'High-ticket prestige framing triggering direct luxury hospitality bookings.'
   },
   {
     id: 'yt-cars-customs',
     client: 'DigititUp Research',
     title: 'Indian Number Plate Cars in Nepal: Rules Decoded 🇳🇵',
     category: 'explainers',
-    views: '980K+',
-    likes: '64.2K',
     tag: 'Policy Explainer',
     poster: 'assets/images/reel_yt_GSl17LsbpE4.jpg',
     youtubeId: 'GSl17LsbpE4',
     desc: 'Fact-checked legal and policy explainer reel on cross-border vehicular regulations with dynamic motion graphics and tax breakdowns.',
-    youtube: { views: '980K', likes: '64.2K', retention: '91%' },
-    facebook: { reach: '1.5M', shares: '22.4K', reactions: '82K' },
-    metrics: { retention: '91% Retention', shares: '22K Shares' }
+    distribution: 'Omnichannel',
+    retention: '91%',
+    format: 'Kinetic 4K',
+    hookSpeed: '< 2.6s',
+    audioMaster: 'Studio Vocals',
+    motionVfx: 'Tax Infographics',
+    blueprintDesc: 'Curiosity gap hook paired with visual flowcharts for high completion rate.'
   },
   {
     id: 'yt-balen-agreement',
     client: 'Civic Analysis',
     title: 'Performance Agreement With PM Balen 😲',
     category: 'explainers',
-    views: '536K+',
-    likes: '41.8K',
     tag: 'Governance',
     poster: 'assets/images/reel_yt_ZiwaBCvdEtU.jpg',
     youtubeId: 'ZiwaBCvdEtU',
     desc: 'High-tempo breakdown of governmental contracts and performance metrics in modern Nepal governance.',
-    youtube: { views: '536K', likes: '41.8K', retention: '89%' },
-    facebook: { reach: '840K', shares: '12.3K', reactions: '49K' },
-    metrics: { views: '536K Views', retention: '89% Retention' }
+    distribution: 'Omnichannel',
+    retention: '89%',
+    format: 'Cinema Grade',
+    hookSpeed: '< 2.5s',
+    audioMaster: 'Sub Bass SFX',
+    motionVfx: 'Document Cuts',
+    blueprintDesc: 'Public interest investigative editing that triggers comments and shares.'
   },
   {
     id: 'yt-domestic-flight',
     client: 'Aviation Economics',
     title: 'Decoding Real Cost of a 25-Min Flight in Nepal ✈️',
     category: 'explainers',
-    views: '310K+',
-    likes: '22.5K',
     tag: 'Aviation Cost',
     poster: 'assets/images/reel_yt_CXJo3bXvOi0.jpg',
     youtubeId: 'CXJo3bXvOi0',
     desc: 'Where does Rs 5,500 actually go? Complete transparent aviation fuel, airport tax, and airline operating margin breakdown.',
-    youtube: { views: '310K', likes: '22.5K', retention: '92%' },
-    facebook: { reach: '650K', shares: '9.8K', reactions: '34K' },
-    metrics: { retention: '92% Retention', shares: '9.8K Shares' }
+    distribution: 'Omnichannel',
+    retention: '92%',
+    format: 'Kinetic 4K',
+    hookSpeed: '< 2.7s',
+    audioMaster: 'Dynamic SFX',
+    motionVfx: '3D Cost Charts',
+    blueprintDesc: 'Value-dense data journalism designed to keep viewers locked until final frame.'
   },
   {
     id: 'yt-google-ai',
     client: 'Tech & AI Insights',
     title: 'Google AI Plus Free for Nepali Students Too 🤯',
     category: 'explainers',
-    views: '390K+',
-    likes: '28.1K',
     tag: 'AI Workflows',
     poster: 'assets/images/reel_yt_DHLrxr6W16s.jpg',
     youtubeId: 'DHLrxr6W16s',
     desc: 'Actionable guide helping university students claim free cutting-edge Gemini / Google AI models in Nepal.',
-    youtube: { views: '390K', likes: '28.1K', retention: '87%' },
-    facebook: { reach: '710K', shares: '16.2K', reactions: '41K' },
-    metrics: { shares: '16K Shares', saves: '9.2K Saves' }
+    distribution: 'Omnichannel',
+    retention: '87%',
+    format: 'Screen Cinema',
+    hookSpeed: '< 2.3s',
+    audioMaster: 'Crisp Vocals',
+    motionVfx: 'Step UI Overlays',
+    blueprintDesc: 'Immediate utility hook generating high bookmarking and WhatsApp group shares.'
   },
   {
     id: 'yt-auto-show',
     client: 'Naima Auto Show',
     title: 'I Visited Naima Auto Show 2026: EV Future 🚗',
     category: 'commercial',
-    views: '1.6M+',
-    likes: '94.0K',
     tag: 'Automotive Expo',
     poster: 'assets/images/reel_yt_2wB8aNNzYoI.jpg',
     youtubeId: '2wB8aNNzYoI',
     desc: 'Rapid-cut cinematic tour of premier automotive brands, concept EVs, and cutting-edge battery technology in Kathmandu.',
-    youtube: { views: '1.6M', likes: '94.0K', retention: '90%' },
-    facebook: { reach: '2.1M', shares: '28.0K', reactions: '110K' },
-    metrics: { views: '1.6M Views', engagement: '11.4%' }
+    distribution: 'Omnichannel',
+    retention: '90%',
+    format: '4K Commercial',
+    hookSpeed: '< 2.4s',
+    audioMaster: 'Exhaust & Bass',
+    motionVfx: 'Speed Ramps',
+    blueprintDesc: 'High-octane commercial pacing elevating event spectacle and sponsor recall.'
   },
   {
     id: 'yt-sinkhole',
     client: 'Civic Journalism',
     title: 'Actually K Ho Bato Ko Khaldo 😲 Sinkholes Decoded',
     category: 'campaigns',
-    views: '596K+',
-    likes: '38.6K',
     tag: 'Civic Engineering',
     poster: 'assets/images/reel_yt_rbQErZEaBpM.jpg',
     youtubeId: 'rbQErZEaBpM',
     desc: 'Civil engineering breakdown of urban road sinking and municipal contractor accountability in Kathmandu.',
-    youtube: { views: '596K', likes: '38.6K', retention: '86%' },
-    facebook: { reach: '940K', shares: '15.1K', reactions: '54K' },
-    metrics: { views: '596K Views', comments: '1.8K Comments' }
+    distribution: 'Omnichannel',
+    retention: '86%',
+    format: 'Field Cinema',
+    hookSpeed: '< 2.8s',
+    audioMaster: 'Foley Sound',
+    motionVfx: 'Geology Graphs',
+    blueprintDesc: 'On-ground investigative reporting exposing municipal engineering oversights.'
   },
   {
     id: 'yt-cursor-ai',
     client: 'AI & Systems',
     title: 'Inside the Strategic Rescue Mission: AI Coding Future',
     category: 'explainers',
-    views: '280K+',
-    likes: '19.4K',
     tag: 'Tech & AI',
     poster: 'assets/images/reel_yt_zZr4o6qqhnM.jpg',
     youtubeId: 'zZr4o6qqhnM',
     desc: 'Fast-paced tech documentary on modern coding assistants, Silicon Valley pivots, and the generative engineering revolution.',
-    youtube: { views: '280K', likes: '19.4K', retention: '88%' },
-    facebook: { reach: '520K', shares: '8.4K', reactions: '29K' },
-    metrics: { watchRate: '88%', shares: '8.4K' }
+    distribution: 'Omnichannel',
+    retention: '88%',
+    format: '4K Master',
+    hookSpeed: '< 2.5s',
+    audioMaster: 'Cyber Synth',
+    motionVfx: 'Code Visuals',
+    blueprintDesc: 'Dense developer storytelling that captures technical leaders and founders.'
   },
   {
     id: 'yt-ai-emotion',
     client: 'Humanity & AI',
     title: 'AI Ma Emotion 🙄 Can Neural Networks Really Feel?',
     category: 'explainers',
-    views: '327K+',
-    likes: '24.1K',
     tag: 'AI Psychology',
     poster: 'assets/images/reel_yt_qBeofk5Azzo.jpg',
     youtubeId: 'qBeofk5Azzo',
     desc: 'A philosophical and technical breakdown on LLM alignment, simulated emotion, and the boundary of artificial intelligence.',
-    youtube: { views: '327K', likes: '24.1K', retention: '85%' },
-    facebook: { reach: '590K', shares: '11.2K', reactions: '36K' },
-    metrics: { retention: '85%', views: '327K Views' }
+    distribution: 'Omnichannel',
+    retention: '85%',
+    format: 'Kinetic 4K',
+    hookSpeed: '< 2.9s',
+    audioMaster: 'Cinema Score',
+    motionVfx: 'Neural Models',
+    blueprintDesc: 'Thought-provoking hook pacing driving debate and high comment engagement.'
   }
 ];
 
@@ -205,71 +229,83 @@ const LONGFORM_DATA = {
     client: 'Pratik Chaudhary · @PratikkChaudhary',
     tag: 'Migration & Economy',
     desc: 'An investigative deep-dive uncovering the macroeconomic push factors, educational arbitrage, and visa economics driving young Nepalis abroad. Packed with data visualisations, on-ground interviews, and high-retention storytelling.',
-    views: '1.8M Reach',
-    duration: '24:18',
-    youtube: { views: '385K', likes: '24.8K', comments: '1.6K', retention: '89%' },
-    facebook: { reach: '1.4M', shares: '4.2K', reactions: '18K' },
-    metrics: { reach: '1.8M Reach', duration: '24:18 Mins' }
+    distribution: 'Omnichannel',
+    retention: '89%',
+    format: '4K Cinema Master',
+    hookSpeed: '< 3.0s',
+    audioMaster: 'Cinema Dialogue',
+    motionVfx: 'Macro Graphics',
+    blueprintDesc: 'Macroeconomic field interviews & kinetic data graphics.'
   },
   'db6fRZjr4yY': {
     title: '3 Corporate Empires Control What You Eat in Nepal',
     client: 'Pratik Chaudhary · @PratikkChaudhary',
     tag: 'Monopoly & Business',
     desc: 'A gripping investigative breakdown revealing the supply chain monopolies controlling commodity imports, FMCG distribution, and daily prices across Nepal.',
-    views: '1.2M Reach',
-    duration: '19:42',
-    youtube: { views: '290K', likes: '18.2K', comments: '980', retention: '87%' },
-    facebook: { reach: '910K', shares: '3.1K', reactions: '12K' },
-    metrics: { reach: '1.2M Reach', duration: '19:42 Mins' }
+    distribution: 'Omnichannel',
+    retention: '87%',
+    format: '4K Cinema Master',
+    hookSpeed: '< 2.8s',
+    audioMaster: 'Docu Score',
+    motionVfx: 'Supply Flowcharts',
+    blueprintDesc: 'Corporate forensics, document analysis & financial flowcharts.'
   },
   'dXNKgdlzy5o': {
     title: 'Accidental EV Revolution in Nepal 🇳🇵',
     client: 'Pratik Chaudhary · @PratikkChaudhary',
     tag: 'Clean Tech & Auto',
     desc: 'How tax arbitrage, domestic hydropower surpluses, and Chinese tech innovation unexpectedly propelled Nepal to the forefront of global EV adoption.',
-    views: '940K Reach',
-    duration: '16:55',
-    youtube: { views: '215K', likes: '14.5K', comments: '820', retention: '91%' },
-    facebook: { reach: '725K', shares: '2.8K', reactions: '9.4K' },
-    metrics: { reach: '940K Reach', duration: '16:55 Mins' }
+    distribution: 'Omnichannel',
+    retention: '91%',
+    format: '4K Cinema Master',
+    hookSpeed: '< 2.6s',
+    audioMaster: 'Drone Audio',
+    motionVfx: '3D Maps & Data',
+    blueprintDesc: 'Hydropower market data & 4K drone cinematography.'
   },
   'QXAc0jkZMI0': {
     title: 'Kathmandu को Traffic Lights किन सधैं बन्द हुन्छन्? (The Engineering Failure)',
     client: 'Pratik Chaudhary · @PratikkChaudhary',
     tag: 'Urban Infrastructure',
     desc: 'An engineering breakdown investigating why smart traffic lights fail in the capital, unpacking sensor malfunctions and contractor bottlenecks.',
-    views: '880K Reach',
-    duration: '14:20',
-    youtube: { views: '198K', likes: '12.1K', comments: '1.1K', retention: '86%' },
-    facebook: { reach: '680K', shares: '2.4K', reactions: '8.9K' },
-    metrics: { reach: '880K Reach', duration: '14:20 Mins' }
+    distribution: 'Omnichannel',
+    retention: '86%',
+    format: '4K Cinema Master',
+    hookSpeed: '< 2.7s',
+    audioMaster: 'Field Audio',
+    motionVfx: 'Traffic Modeling',
+    blueprintDesc: 'Urban flow simulations & engineering post-mortem.'
   },
   'V6rVkqZ_sDg': {
     title: "Farmers are Broke, Consumers are Broke: Who is Stealing Nepal's Wealth?",
     client: 'Pratik Chaudhary · @PratikkChaudhary',
     tag: 'Investigative Economy',
     desc: 'Tracking the 400% price markup between rural farmers in Tarai and Kathmandu retail grocery carts, unmasking middleman syndicates.',
-    views: '1.1M Reach',
-    duration: '21:10',
-    youtube: { views: '310K', likes: '21.4K', comments: '1.4K', retention: '92%' },
-    facebook: { reach: '820K', shares: '3.9K', reactions: '14K' },
-    metrics: { reach: '1.1M Reach', duration: '21:10 Mins' }
+    distribution: 'Omnichannel',
+    retention: '92%',
+    format: '4K Cinema Master',
+    hookSpeed: '< 2.5s',
+    audioMaster: 'Investigative SFX',
+    motionVfx: 'Price Markup Rigs',
+    blueprintDesc: 'Field investigations & 3D price markup data models.'
   },
   'kPijUoqayOM': {
     title: 'Dark Reality of IT Jobs in Nepal 😔 | Pratik Tharu',
     client: 'Pratik Chaudhary · @PratikkChaudhary',
     tag: 'Tech Careers & Reality',
     desc: 'An insider audit on tech outsourcing sweatshops, developer salary ceilings, client contract disparities, and the realistic path for high-earning tech talent.',
-    views: '1.5M Reach',
-    duration: '28:34',
-    youtube: { views: '420K', likes: '31.0K', comments: '2.2K', retention: '90%' },
-    facebook: { reach: '1.1M', shares: '5.8K', reactions: '22K' },
-    metrics: { reach: '1.5M Reach', duration: '28:34 Mins' }
+    distribution: 'Omnichannel',
+    retention: '90%',
+    format: '4K Cinema Master',
+    hookSpeed: '< 2.6s',
+    audioMaster: 'Studio Vocals',
+    motionVfx: 'Salary Data Rigs',
+    blueprintDesc: 'Developer salary data & tech industry insider audit.'
   }
 };
 
 /* ================= ADAPTIVE CINEMA MODAL MANAGER ================= */
-function openCinemaModal({ youtubeId, title, client, tag, desc, metrics = {}, youtube = {}, facebook = {}, mode = 'mode-vertical', poster = '' }) {
+function openCinemaModal({ youtubeId, title, client, tag, desc, distribution, retention, format, hookSpeed, audioMaster, motionVfx, blueprintDesc, metrics = {}, youtube = {}, facebook = {}, mode = 'mode-vertical', poster = '' }) {
   const modal = document.getElementById('reelModal');
   const container = document.getElementById('modalContainer');
   const videoBox = document.getElementById('modalVideoBox');
@@ -277,20 +313,15 @@ function openCinemaModal({ youtubeId, title, client, tag, desc, metrics = {}, yo
   const tagEl = document.getElementById('modalTag');
   const descEl = document.getElementById('modalDesc');
 
-  // Dual Verified Channel Metric Targets
-  const ytViewsEl = document.getElementById('modalYtViews');
-  const ytLikesEl = document.getElementById('modalYtLikes');
-  const ytRetEl = document.getElementById('modalYtRetention');
+  // Multi-Platform Combined & Blueprint Target Elements
+  const distEl = document.getElementById('modalDistribution');
+  const retEl = document.getElementById('modalRetention');
+  const formatEl = document.getElementById('modalFormat');
 
-  const fbReachEl = document.getElementById('modalFbReach');
-  const fbSharesEl = document.getElementById('modalFbShares');
-  const fbReactEl = document.getElementById('modalFbReactions');
-
-  // Fallback metrics elements if present
-  const metricVal1 = document.getElementById('modalMetricVal1');
-  const metricLbl1 = document.getElementById('modalMetricLbl1');
-  const metricVal2 = document.getElementById('modalMetricVal2');
-  const metricLbl2 = document.getElementById('modalMetricLbl2');
+  const hookEl = document.getElementById('modalHookVelocity');
+  const audioEl = document.getElementById('modalAudioMaster');
+  const motionEl = document.getElementById('modalKineticMotion');
+  const blueprintEl = document.getElementById('modalBlueprintDesc');
 
   const orderBtn = document.getElementById('modalOrderBtn');
   const ytBtn = document.getElementById('modalYtBtn');
@@ -300,25 +331,25 @@ function openCinemaModal({ youtubeId, title, client, tag, desc, metrics = {}, yo
   // Set Modal Display Mode
   container.className = `reel-modal-container ${mode}`;
 
+  // Reset scroll positions so modal always starts at top
+  const infoBox = container.querySelector('.modal-info-box');
+  if (infoBox) infoBox.scrollTop = 0;
+  container.scrollTop = 0;
+
   titleEl.textContent = title;
   tagEl.textContent = `${client} · ${tag}`;
   descEl.textContent = desc;
 
-  // Populate YouTube Verified Card
-  if (ytViewsEl) ytViewsEl.textContent = youtube.views || '500K+';
-  if (ytLikesEl) ytLikesEl.textContent = youtube.likes || '45K';
-  if (ytRetEl) ytRetEl.textContent = youtube.retention || '88%';
+  // Populate Combined Omnichannel Performance Card
+  if (distEl) distEl.textContent = distribution || '4 Platforms';
+  if (retEl) retEl.textContent = retention || (youtube && youtube.retention) || '88%+';
+  if (formatEl) formatEl.textContent = format || (mode === 'mode-widescreen' ? '4K Cinema' : '9:16 Cinema');
 
-  // Populate Facebook Viral Card
-  if (fbReachEl) fbReachEl.textContent = facebook.reach || '800K+';
-  if (fbSharesEl) fbSharesEl.textContent = facebook.shares || '12K';
-  if (fbReactEl) fbReactEl.textContent = facebook.reactions || '40K';
-
-  // Populate fallback single-grid
-  if (metricVal1) metricVal1.textContent = youtube.views || metrics['views'] || '600K+';
-  if (metricLbl1) metricLbl1.textContent = 'YouTube Views';
-  if (metricVal2) metricVal2.textContent = facebook.reach || metrics['reach'] || '900K+';
-  if (metricLbl2) metricLbl2.textContent = 'Facebook Reach';
+  // Populate Production & Strategy Blueprint Card
+  if (hookEl) hookEl.textContent = hookSpeed || '< 3s';
+  if (audioEl) audioEl.textContent = audioMaster || 'Spatial Mix';
+  if (motionEl) motionEl.textContent = motionVfx || 'Cinema';
+  if (blueprintEl) blueprintEl.textContent = blueprintDesc || 'Engineered for viral retention and organic syndication across all feeds';
 
   // Pre-filled WhatsApp CTA
   const waText = encodeURIComponent(`Hi Digititup Media! I watched "${title}". I want to produce a high-retention video project like this for my brand!`);
@@ -417,7 +448,7 @@ function initReelsShowcase() {
         <div class="reel-card-gradient"></div>
         <div class="reel-card-header">
           <span class="reel-tag-badge">${reel.tag}</span>
-          <span class="reel-views">🔥 ${reel.views}</span>
+          <span class="reel-views">✦ Multi-Platform</span>
         </div>
         <div class="reel-play-overlay">
           <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
@@ -429,24 +460,27 @@ function initReelsShowcase() {
           </span>
           <h4 class="reel-card-title">${reel.title}</h4>
 
-          <!-- Dual Real Platform Verification Badges -->
-          <div class="reel-platform-chips">
-            <span class="platform-chip chip-yt">
-              <svg width="10" height="10" viewBox="0 0 24 24" fill="#ff0000"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
-              YT: ${reel.youtube ? reel.youtube.views : reel.views}
-            </span>
-            <span class="platform-chip chip-fb">
-              <svg width="10" height="10" viewBox="0 0 24 24" fill="#1877f2"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
-              FB: ${reel.facebook ? reel.facebook.reach : '820K'}
-            </span>
+          <!-- Multi-Platform Syndication Badges with 4 official logos -->
+          <div class="reel-platform-chips combined-chips">
+            <div class="reel-mini-logos">
+              <!-- YouTube -->
+              <svg class="m-ico-yt" width="13" height="13" viewBox="0 0 24 24" fill="#ff0000"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+              <!-- Instagram -->
+              <svg class="m-ico-ig" width="13" height="13" viewBox="0 0 24 24" fill="#E4405F"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+              <!-- TikTok -->
+              <svg class="m-ico-tk" width="13" height="13" viewBox="0 0 24 24" fill="#00f2fe"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64c.298-.002.595.042.88.13V9.4a6.33 6.33 0 0 0-1-.08A6.34 6.34 0 0 0 3 15.66a6.34 6.34 0 0 0 10.82 4.47c1.37-1.37 2.13-3.23 2.13-5.17V8.69a8.18 8.18 0 0 0 4.78 1.52V6.76c-.38-.01-.76-.03-1.14-.07z"/></svg>
+              <!-- Facebook -->
+              <svg class="m-ico-fb" width="13" height="13" viewBox="0 0 24 24" fill="#1877f2"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+            </div>
+            <span class="platform-chip chip-syndicated">Cross-Platform Distribution</span>
           </div>
 
           <div class="reel-stats-bar">
-            <span class="reel-like-count">
-              <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" color="#ff4757"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
-              ${reel.likes}
+            <span class="reel-retention-rate">
+              <span class="retention-dot"></span>
+              ${reel.retention || '88%'} Retention Rate
             </span>
-            <span style="color:var(--green);font-weight:700;">Click to watch ↗</span>
+            <span class="reel-play-callout">Click to watch ↗</span>
           </div>
         </div>
       `;
@@ -473,9 +507,13 @@ function initReelsShowcase() {
           client: reel.client,
           tag: reel.tag,
           desc: reel.desc,
-          metrics: reel.metrics,
-          youtube: reel.youtube,
-          facebook: reel.facebook,
+          distribution: reel.distribution,
+          retention: reel.retention,
+          format: reel.format,
+          hookSpeed: reel.hookSpeed,
+          audioMaster: reel.audioMaster,
+          motionVfx: reel.motionVfx,
+          blueprintDesc: reel.blueprintDesc,
           mode: 'mode-vertical',
           poster: reel.poster
         });
@@ -544,9 +582,13 @@ function initLongformShowcase() {
         client: data.client,
         tag: data.tag,
         desc: data.desc,
-        metrics: data.metrics,
-        youtube: data.youtube,
-        facebook: data.facebook,
+        distribution: data.distribution,
+        retention: data.retention,
+        format: data.format,
+        hookSpeed: data.hookSpeed,
+        audioMaster: data.audioMaster,
+        motionVfx: data.motionVfx,
+        blueprintDesc: data.blueprintDesc,
         mode: 'mode-widescreen',
         poster: ''
       });
@@ -635,7 +677,7 @@ function initInteractive3DHeroPhone() {
     vip: {
       img: 'assets/images/hero_phone_vip.jpg',
       badge: '<i>●</i> VIP FOUNDER REEL',
-      views: '🔥 1.4M Reach',
+      views: '✦ Multi-Platform Reach',
       client: 'Founder & Executive Suite',
       caption: 'Scaling digital authority on LinkedIn & Reels with 4K on-location cinema shoots and high-retention ghost-scripting.',
       targetReelId: 'yt-focus-secret'
@@ -643,7 +685,7 @@ function initInteractive3DHeroPhone() {
     dew: {
       img: 'assets/images/card_mountain_dew.png',
       badge: '<i>●</i> VIRAL CAMPAIGN',
-      views: '🔥 1.2M Views',
+      views: '✦ Multi-Channel Campaign',
       client: 'Mountain Dew Nepal',
       caption: 'Yamaha FZ-F1 Giveaway campaign featuring high-energy pacing and interactive QR scan integration.',
       targetReelId: 'yt-auto-show'
@@ -651,7 +693,7 @@ function initInteractive3DHeroPhone() {
     mg: {
       img: 'assets/images/card_mg_s5.png',
       badge: '<i>●</i> AUTOMOTIVE TVC',
-      views: '🔥 540K Views',
+      views: '✦ Cinema TVC & Reels',
       client: 'MG Motors Nepal',
       caption: 'High-impact TVC and vertical feature strategy for the MG S5 EV focused on luxury, sustainability, and urban dynamics.',
       targetReelId: 'yt-yatri-p2'
