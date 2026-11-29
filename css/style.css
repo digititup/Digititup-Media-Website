@@ -1627,9 +1627,16 @@ header.site-header.scrolled .nav-bar {
   opacity: 0.22;
   z-index: 0;
 }
+.glow-fb {
+  top: -40px;
+  left: 5%;
+  width: 340px;
+  height: 340px;
+  background: radial-gradient(circle, #1877f2 0%, transparent 70%);
+}
 .glow-yt {
   top: -40px;
-  left: 10%;
+  right: 12%;
   width: 320px;
   height: 320px;
   background: radial-gradient(circle, #ff0000 0%, transparent 70%);
@@ -1711,12 +1718,12 @@ header.site-header.scrolled .nav-bar {
   color: #ffffff;
 }
 
-/* 3-Column Grid */
+/* 4-Card 2x2 Grid (Facebook, YouTube, Instagram Reels, TikTok) */
 .dominate-grid {
   position: relative;
   z-index: 1;
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(2, 1fr);
   gap: 24px;
   margin-bottom: 36px;
 }
@@ -1747,6 +1754,37 @@ header.site-header.scrolled .nav-bar {
 }
 
 /* Card Specific Brand Theming */
+/* 0. Facebook (First Card) */
+.card-fb {
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.6), 0 0 35px rgba(24, 119, 242, 0.12);
+}
+.card-fb::before {
+  background: linear-gradient(90deg, transparent, #1877f2, #60a5fa, transparent);
+}
+.card-fb:hover {
+  transform: translateY(-8px);
+  border-color: rgba(24, 119, 242, 0.55);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.8), 0 0 45px rgba(24, 119, 242, 0.28);
+}
+.logo-fb {
+  background: rgba(24, 119, 242, 0.14);
+  color: #1877f2;
+  border: 1px solid rgba(24, 119, 242, 0.4);
+  box-shadow: 0 0 20px rgba(24, 119, 242, 0.35);
+}
+.tag-fb {
+  background: rgba(24, 119, 242, 0.14);
+  color: #60a5fa;
+  border: 1px solid rgba(24, 119, 242, 0.35);
+}
+.link-fb {
+  color: #60a5fa;
+}
+.link-fb:hover {
+  background: rgba(24, 119, 242, 0.14);
+  border-color: rgba(24, 119, 242, 0.45);
+}
+
 /* 1. YouTube */
 .card-yt {
   box-shadow: 0 16px 40px rgba(0, 0, 0, 0.6), 0 0 35px rgba(255, 0, 0, 0.08);
@@ -4501,6 +4539,179 @@ header.site-header.scrolled .nav-bar {
 
 .plan-features li svg { color: var(--green); flex-shrink: 0; margin-top: 2px; }
 
+/* Dedicated Video Editor Spotlight Card (NPR 40K/mo) */
+.editor-hire-card {
+  margin-top: 32px;
+  padding: 36px 34px;
+  border-radius: var(--radius-xl);
+  background: linear-gradient(135deg, rgba(33, 216, 0, 0.08) 0%, rgba(168, 85, 247, 0.07) 55%, rgba(10, 16, 12, 0.92) 100%);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border: 1px solid rgba(33, 216, 0, 0.35);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.7), 0 0 38px rgba(33, 216, 0, 0.14), inset 0 1px 1px rgba(255, 255, 255, 0.18);
+  display: grid;
+  grid-template-columns: 1.45fr 0.85fr;
+  gap: 32px;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+  transition: all var(--duration) var(--ease);
+}
+
+.editor-hire-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, var(--green), #c084fc, transparent);
+}
+
+.editor-hire-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--green);
+  box-shadow: 0 30px 70px rgba(0, 0, 0, 0.85), 0 0 48px rgba(33, 216, 0, 0.25), inset 0 1px 1px rgba(255, 255, 255, 0.22);
+}
+
+.editor-hire-left {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.editor-hire-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  width: fit-content;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--green);
+  background: rgba(33, 216, 0, 0.12);
+  border: 1px solid rgba(33, 216, 0, 0.35);
+  padding: 5px 14px;
+  border-radius: var(--radius-full);
+}
+
+.editor-hire-title {
+  font-size: clamp(22px, 2.5vw, 28px);
+  font-weight: 800;
+  color: #ffffff;
+  line-height: 1.25;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+.editor-hire-subpill {
+  font-size: 12px;
+  font-weight: 700;
+  color: #e9d5ff;
+  background: rgba(168, 85, 247, 0.18);
+  border: 1px solid rgba(168, 85, 247, 0.42);
+  padding: 4px 12px;
+  border-radius: var(--radius-full);
+  letter-spacing: 0.02em;
+}
+
+.editor-hire-desc {
+  font-size: 14.5px;
+  color: var(--ink-2);
+  line-height: 1.6;
+  max-width: 660px;
+}
+
+.editor-hire-desc strong {
+  color: #ffffff;
+}
+
+.editor-hire-perks {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px 18px;
+  margin-top: 4px;
+}
+
+.editor-perk-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  font-size: 13.5px;
+  color: var(--ink-2);
+  line-height: 1.4;
+}
+
+.editor-perk-item svg {
+  color: var(--green);
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.editor-perk-item strong {
+  color: #ffffff;
+}
+
+.editor-hire-right {
+  background: rgba(6, 10, 7, 0.65);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: var(--radius-lg);
+  padding: 26px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  text-align: center;
+}
+
+.editor-price-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+
+.editor-price-lbl {
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--ink-3);
+}
+
+.editor-price-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: center;
+  gap: 6px;
+}
+
+.editor-price-val {
+  font-size: 40px;
+  font-weight: 800;
+  color: #ffffff;
+  letter-spacing: -0.03em;
+  line-height: 1;
+}
+
+.editor-price-note {
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--green);
+}
+
+.editor-hire-cta {
+  width: 100%;
+  justify-content: center;
+}
+
+.platform-item b {
+  color: var(--green);
+  font-weight: 700;
+}
+
 /* ================= CONTACT FORM ================= */
 .contact-sec {
   background: linear-gradient(180deg, var(--bg) 0%, var(--bg-2) 100%);
@@ -4945,6 +5156,8 @@ footer.site-footer {
   }
 
   .hero-stats-row { grid-template-columns: repeat(2, 1fr); gap: 16px; }
+  .editor-hire-card { grid-template-columns: 1fr; padding: 26px 20px; gap: 22px; }
+  .editor-hire-perks { grid-template-columns: 1fr; }
   .reel-card { flex: 0 0 230px; height: 410px; }
   .ad-pipeline-grid { grid-template-columns: 1fr; }
   .vip-card, .vip-section-card { padding: 36px 20px; }
