@@ -315,10 +315,12 @@ header.site-header {
   transition: all 0.4s var(--ease);
 }
 
+/* Header capsule matches the content area below (.wrap minus its 24px side padding) */
 .site-header .wrap {
   pointer-events: auto;
-  max-width: 1160px;
-  padding-inline: 20px;
+  width: calc(100% - 48px);
+  max-width: calc(var(--max-w) - 48px);
+  padding-inline: 22px 14px;
 }
 
 .nav-bar {
@@ -1548,10 +1550,9 @@ header.site-header.scrolled .nav-bar {
   border: 1px solid var(--border);
   border-radius: var(--radius-xl);
   display: flex;
-  align-items: center;
-  justify-content: space-between;
-  flex-wrap: wrap;
-  gap: 20px;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 14px;
 }
 
 .platform-strip-title {
@@ -1565,7 +1566,8 @@ header.site-header.scrolled .nav-bar {
 .platform-list {
   display: flex;
   align-items: center;
-  gap: 32px;
+  justify-content: space-between;
+  gap: 14px 16px;
   flex-wrap: wrap;
 }
 
@@ -1574,8 +1576,9 @@ header.site-header.scrolled .nav-bar {
   align-items: center;
   gap: 10px;
   color: var(--ink-2);
-  font-size: 14px;
+  font-size: 12.5px;
   font-weight: 600;
+  white-space: nowrap;
   text-decoration: none;
   transition: all var(--duration) var(--ease);
 }
@@ -4070,8 +4073,16 @@ header.site-header.scrolled .nav-bar {
 /* ================= SERVICES SECTION ================= */
 .services-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
-  gap: 24px;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+}
+
+@media (max-width: 1100px) {
+  .services-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 600px) {
+  .services-grid { grid-template-columns: 1fr; }
 }
 
 .service-card {
@@ -4080,11 +4091,12 @@ header.site-header.scrolled .nav-bar {
   -webkit-backdrop-filter: blur(20px);
   border: 1px solid var(--border);
   border-radius: var(--radius-lg);
-  padding: 36px 28px;
+  padding: 26px 20px;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  gap: 24px;
+  gap: 18px;
+  min-width: 0;
   transition: all var(--duration) var(--ease);
   position: relative;
   overflow: hidden;
@@ -4113,9 +4125,9 @@ header.site-header.scrolled .nav-bar {
 .service-card:hover::before { opacity: 1; }
 
 .service-icon-wrap {
-  width: 56px;
-  height: 56px;
-  border-radius: 16px;
+  width: 48px;
+  height: 48px;
+  border-radius: 14px;
   background: var(--green-subtle);
   border: 1px solid var(--green-border);
   color: var(--green);
@@ -4126,25 +4138,28 @@ header.site-header.scrolled .nav-bar {
   box-shadow: 0 0 16px var(--green-glow);
 }
 
-.service-title { font-size: 20px; font-weight: 700; margin-bottom: 12px; }
-.service-desc { font-size: 14px; color: var(--ink-2); line-height: 1.6; }
+.service-title { font-size: 17px; font-weight: 700; margin: 6px 0 8px; line-height: 1.3; }
+.service-desc { font-size: 13.5px; color: var(--ink-2); line-height: 1.55; }
 
 .service-features {
   list-style: none;
   display: flex;
   flex-direction: column;
-  gap: 10px;
-  padding-top: 16px;
+  gap: 8px;
+  padding-top: 14px;
   border-top: 1px solid var(--border);
 }
 
 .service-features li {
-  font-size: 13px;
+  font-size: 12.5px;
   color: var(--ink-2);
   display: flex;
-  align-items: center;
+  align-items: flex-start;
   gap: 8px;
+  line-height: 1.4;
 }
+
+.service-features li svg { margin-top: 2px; }
 
 .service-features li svg { color: var(--green); flex-shrink: 0; }
 
@@ -4702,6 +4717,10 @@ header.site-header.scrolled .nav-bar {
   color: var(--green);
 }
 
+/* NGO / INGO Awareness Campaign Card */
+.ngo-campaign-card { margin-top: 28px; }
+.ngo-perk-emoji { flex-shrink: 0; font-size: 15px; line-height: 1.3; }
+
 .editor-hire-cta {
   width: 100%;
   justify-content: center;
@@ -5133,7 +5152,7 @@ footer.site-footer {
   }
 
   .site-header .wrap {
-    padding-inline: 14px;
+    padding-inline: 18px 14px;
   }
 
   .nav-bar {
@@ -5163,7 +5182,7 @@ footer.site-footer {
   .vip-card, .vip-section-card { padding: 36px 20px; }
   .vip-platform-summary { width: 100%; }
   .vip-summary-item { flex: 1 1 calc(50% - 10px); min-width: 140px; }
-  .platform-strip { justify-content: center; }
+  .platform-strip { align-items: center; text-align: center; }
   .platform-list { justify-content: center; gap: 20px; }
   .footer-top { grid-template-columns: 1fr; gap: 36px; }
   .footer-bottom { flex-direction: column; text-align: center; }
