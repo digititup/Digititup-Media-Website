@@ -906,7 +906,7 @@ function initPricingToggle() {
         discountFlow.style.display = 'inline-block';
       }
       if (btnFlow) {
-        btnFlow.href = `https://wa.me/9779812414094?text=${encodeURIComponent("Hi Digititup Media! I want to lock the Flow Plan with Annual 20% Discount (NPR 40,000/month - 10-12 reels/month). Let's discuss!")}`;
+        btnFlow.href = `https://wa.me/9779812414094?text=${encodeURIComponent("Hi Digititup Media! I want to lock the Flow Plan with Annual 20% Discount (NPR 40,000/month - 8 reels/month). Let's discuss!")}`;
       }
 
       if (btnViral) {
@@ -936,7 +936,7 @@ function initPricingToggle() {
         discountFlow.style.display = 'none';
       }
       if (btnFlow) {
-        btnFlow.href = `https://wa.me/9779812414094?text=${encodeURIComponent("Hi Digititup Media! I want to get started with the Flow Plan (NPR 50,000/month - 10-12 reels/month). Let's discuss!")}`;
+        btnFlow.href = `https://wa.me/9779812414094?text=${encodeURIComponent("Hi Digititup Media! I want to get started with the Flow Plan (NPR 50,000/month - 8 reels/month). Let's discuss!")}`;
       }
 
       if (btnViral) {
