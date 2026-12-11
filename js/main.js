@@ -151,35 +151,35 @@ const REELS_DATA = [
   }
 ];
 
-/* ================= LONG-FORM FACEBOOK & YOUTUBE SERIES (VERIFIED NOV 2026) ================= */
+/* ================= LONG-FORM FACEBOOK & YOUTUBE SERIES (VERIFIED DEC 2026) ================= */
 const LONGFORM_DATA = {
   'qU4_9hUVkEY': {
     title: 'EV Scooter vs Petrol Scooter Ultimate Guide in Nepali 😳',
     client: 'Pratik Chaudhary · @PratikkChaudhary',
     tag: 'EV & Consumer Tech',
-    desc: 'Comprehensive financial and real-world buyer breakdown comparing EV vs petrol two-wheelers in Nepal — verified 345,893+ plays and 7.4K+ reactions on Facebook.',
+    desc: 'Comprehensive financial and real-world buyer breakdown comparing EV vs petrol two-wheelers in Nepal — verified 450.5K+ views across YouTube and Facebook, with 7.4K+ reactions.',
     distribution: '4 Platforms',
-    retention: '345.9K FB',
-    reachLabel: 'Facebook Plays',
+    retention: '450.5K',
+    reachLabel: 'YouTube + Facebook Views',
     format: '4K Master (14:56)',
     hookSpeed: '< 2.5s',
     audioMaster: 'Dynamic SFX',
     motionVfx: 'Cost Matrix Rigs',
-    blueprintDesc: 'Consumer ROI comparison driving 345K+ organic Facebook plays & high shares.'
+    blueprintDesc: 'Consumer ROI comparison driving 450K+ organic views & high shares.'
   },
   'z_js1Cy8wWM': {
     title: 'किन मासिक रु ५०,००० नेपालमा नयाँ Middle Class बन्यो?',
     client: 'Pratik Chaudhary · @PratikkChaudhary',
     tag: 'Economy & Cost of Living',
-    desc: 'Viral economic deep-dive examining Kathmandu inflation and household budgets — hitting 324,602+ plays on Facebook.',
+    desc: 'Viral economic deep-dive examining Kathmandu inflation and household budgets — hitting 344.3K+ views across YouTube and Facebook.',
     distribution: '4 Platforms',
-    retention: '324.6K FB',
-    reachLabel: 'Facebook Plays',
+    retention: '344.3K',
+    reachLabel: 'YouTube + Facebook Views',
     format: '4K Master (06:40)',
     hookSpeed: '< 2.5s',
     audioMaster: 'Studio Vocals',
     motionVfx: '3D Economic Charts',
-    blueprintDesc: 'Data journalism & urban cost breakdowns reaching 324K+ viewers on Facebook.'
+    blueprintDesc: 'Data journalism & urban cost breakdowns reaching 344K+ viewers.'
   },
   'rhD8SYs8uh0': {
     title: 'देउसी-भैलो कसरी जबरजस्ती चन्दा संकलन बन्यो?',
@@ -619,7 +619,7 @@ function initInteractive3DHeroPhone() {
     vip: {
       img: 'assets/images/hero_phone_vip.jpg',
       badge: '<i>●</i> VIP FOUNDER REEL',
-      views: '✦ 4.99M+ Network Views',
+      views: '✦ 12.9M+ Network Views',
       client: 'Founder & Executive Suite',
       caption: 'Scaling digital authority across YouTube, TikTok, Instagram & Meta with 4K shoots and high-retention ghost-scripting.',
       targetReelId: 'tt-elephant'
